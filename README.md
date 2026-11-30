@@ -1,8 +1,8 @@
-<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:0A3D62,40:0077B6,75:00B4D8,100:90E0EF&height=180&section=header&text=Maxence%20C&fontSize=42&fontColor=FFFFFF&fontAlignY=35&animation=twinkling" />
+<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:0A3D62,40:0077B6,75:00B4D8,100:90E0EF&height=180&section=header&text=Maxence%20C&fontSize=42&fontColor=FFFFFF&fontAlignY=35&stroke=FFFFFF&strokeWidth=1.5&animation=twinkling" />
 
 ### Développeur web fullstack JavaScript · ex-3D/VFX ✨
 
-<p align="center"><img alt="Bienvenue ! J’aime apprendre et partager. Au plaisir de travailler ensemble ! ;)" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=Bienvenue%20!;J%E2%80%99aime%20apprendre%20et%20partager;Au%20plaisir%20de%20travailler%20ensemble%20!%20%3B)" /></p>
+<p align="center"><img alt="Bienvenue ! J’aime apprendre et partager. Au plaisir de travailler ensemble ! ;)" src="https://readme-typing-svg.demolab.com?font=Fragment+Mono&weight=400&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=Bienvenue%20!;J%E2%80%99aime%20apprendre%20et%20partager;Au%20plaisir%20de%20travailler%20ensemble%20!%20%3B)" /></p>
 
 Après 5 ans dans la 3D et les effets visuels, je me suis reconverti dans le développement web. Je suis en formation à Ada Tech School, près de Nantes, depuis mai 2026.
 
