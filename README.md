@@ -1,6 +1,14 @@
-# Maxence Chotard
+<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:0A3D62,40:0077B6,75:00B4D8,100:90E0EF&height=180&section=header&text=Maxence%20C&fontSize=42&fontColor=FFFFFF&fontAlignY=35&animation=twinkling" />
 
-Développeur web fullstack JavaScript en reconversion, en formation à Ada Tech School près de Nantes depuis mai 2026. Je viens de la 3D et du visuel, et je cherche une alternance d’un an en développement web à partir de février-mars 2027.
+### Développeur web fullstack JavaScript · ex-3D/VFX ✨
+
+<p align="center"><img alt="Bienvenue ! J’aime apprendre et partager. Au plaisir de travailler ensemble ! ;)" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=Bienvenue%20!;J%E2%80%99aime%20apprendre%20et%20partager;Au%20plaisir%20de%20travailler%20ensemble%20!%20%3B)" /></p>
+
+Après 5 ans dans la 3D et les effets visuels, je me suis reconverti dans le développement web. Je suis en formation à Ada Tech School, près de Nantes, depuis mai 2026.
+
+🔎 **Je cherche une alternance d'un an en développement web à partir de février–mars 2027.**
+
+📫 makibaypro@gmail.com · [LinkedIn](https://www.linkedin.com/in/maxence-chotard)
 
 ## Compétences
 <table><tr>
@@ -11,16 +19,16 @@ Développeur web fullstack JavaScript en reconversion, en formation à Ada Tech 
 <img alt="CSS3" src="https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white" />
 <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=white" />
 <img alt="React" src="https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=white" />
-<img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" />
-<img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind%20CSS-38B2AC?style=flat&logo=tailwindcss&logoColor=white" />
 <img alt="Node.js" src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white" />
 <img alt="Express" src="https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white" />
-<img alt="Java" src="https://img.shields.io/badge/Java-007396?style=flat&logo=openjdk&logoColor=white" />
 <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" />
+<img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind%20CSS-38B2AC?style=flat&logo=tailwindcss&logoColor=white" />
 <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" />
 <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" />
-<img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" />
+<img alt="Java" src="https://img.shields.io/badge/Java-007396?style=flat&logo=openjdk&logoColor=white" />
+<img alt="Figma" src="https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white" />
 <img alt="Vitest" src="https://img.shields.io/badge/Vitest-6E9F18?style=flat&logo=vitest&logoColor=white" />
+<img alt="Jest" src="https://img.shields.io/badge/Jest-C21325?style=flat&logo=jest&logoColor=white" />
 </div>
 </td>
 <td valign="top">
@@ -29,18 +37,70 @@ Développeur web fullstack JavaScript en reconversion, en formation à Ada Tech 
 <li>Curiosité</li>
 <li>Adaptabilité</li>
 <li>Travail d’équipe</li>
+<li>Esprit critique</li>
 <li>Résolution de problèmes</li>
+<li>Créativité</li>
 </ul>
 </td>
 </tr></table>
 
-## Projets épinglés
-<p>
-<a href="https://github.com/Lucille-R/adaremise"><img alt="Dépôt adaremise" src="https://github-readme-stats.vercel.app/api/pin/?username=Lucille-R&repo=adaremise&theme=github_dark" /></a>
-<a href="https://github.com/Makibaypro/ideerando"><img alt="Dépôt ideerando" src="https://github-readme-stats.vercel.app/api/pin/?username=Makibaypro&repo=ideerando&theme=github_dark" /></a>
-<a href="https://github.com/Makibaypro/machine-a-invocation"><img alt="Dépôt machine-a-invocation" src="https://github-readme-stats.vercel.app/api/pin/?username=Makibaypro&repo=machine-a-invocation&theme=github_dark" /></a>
-<a href="https://github.com/Makibaypro/adataviz"><img alt="Dépôt adataviz" src="https://github-readme-stats.vercel.app/api/pin/?username=Makibaypro&repo=adataviz&theme=github_dark" /></a>
-</p>
+## Projets
+
+### 🤝 [ViAssist](https://github.com/galimvar/viassist)
+<sub>PROJET D'ÉQUIPE · 4 PERSONNES · EN COURS</sub>
+
+Application web pour les aidants d'un proche en perte d'autonomie : organiser le quotidien et partager les informations avec les intervenants à domicile.
+
+**Ma part : le module Agenda, du front au back**
+- Page Agenda avec vues jour, semaine et mois
+- Requêtes SQL et routes protégées par l'authentification
+- Tests HTTP, navigation entre les jours, état de chargement
+- User stories et maquettes de référence
+
+`React` `Tailwind` `Express` `PostgreSQL`
+
+---
+
+### ♻️ [AdaRemise](https://github.com/Lucille-R/adaremise)
+<sub>PROJET D'ÉQUIPE · 3 PERSONNES · FIN DE BLOC 1</sub>
+
+Gestion de stock pour La Remise, une ressourcerie associative : bénévoles, stock filtrable, dépôts de dons et tableau de bord statistique.
+
+**Ma part**
+- Tableau de bord statistique : graphiques Chart.js (activité des bénévoles, réparations, chiffre d'affaires, statuts du stock)
+- Routes et requêtes SQL des stats, documentées et testées dans Swagger
+- Module Bénévoles : routes, composant, gestion d'erreurs
+- Barre de navigation et en-tête
+- Relecture et merge d'une bonne partie des pull requests de l'équipe
+
+`React` `Express` `PostgreSQL` `Chart.js` `Swagger`
+
+---
+
+<table>
+<tr>
+<td valign="top" width="50%">
+
+### 🥾 [Idée Rando](https://github.com/Makibaypro/ideerando)
+<sub>PROJET SOLO</sub>
+
+Catalogue de randonnées : choix d'une rando parmi 12, fiche détaillée (difficulté, durée, dénivelé) et visuels qui s'adaptent au niveau.
+
+`React` `Vite`
+
+</td>
+<td valign="top" width="50%">
+
+### 🅿️ [adataviz](https://github.com/Makibaypro/adataviz)
+<sub>PROJET SOLO</sub>
+
+Places de stationnement à Paris via l'API Open Data de la Ville : recherche, filtres et carrousel de fiches.
+
+`JavaScript` `Vite` `Vitest`
+
+</td>
+</tr>
+</table>
 
 ## Statistiques GitHub
 ![Statistiques GitHub](https://github-readme-stats.vercel.app/api?username=Makibaypro&show_icons=true&theme=github_dark)
@@ -56,13 +116,4 @@ Développeur web fullstack JavaScript en reconversion, en formation à Ada Tech 
 </td>
 </tr></table>
 
-### Contributions
-![Calendrier des contributions GitHub](https://ghchart.rshah.org/2f81f7/Makibaypro)
-
-## Liens
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/Makibaypro/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/maxence-chotard)
-
 ![Visites du profil](https://komarev.com/ghpvc/?username=Makibaypro&label=Visites&color=0369a1&style=flat)
-
-<!-- readme-generator:config eyJuYW1lIjoiTWF4ZW5jZSBDIiwidXNlcm5hbWUiOiJNYWtpYmF5cHJvIiwiYmlvIjoiRMOpdmVsb3BwZXVyIHdlYiBmdWxsc3RhY2sgSmF2YVNjcmlwdCBlbiByZWNvbnZlcnNpb24sIGVuIGZvcm1hdGlvbiDDoCBBZGEgVGVjaCBTY2hvb2wgcHLDqHMgZGUgTmFudGVzIGRlcHVpcyBtYWkgMjAyNi4gSmUgdmllbnMgZGUgbGEgM0QgZXQgZHUgdmlzdWVsLCBldCBqZSBjaGVyY2hlIHVuZSBhbHRlcm5hbmNlIGVuIGTDqXZlbG9wcGVtZW50IHdlYi4iLCJzb2Z0U2tpbGxzUHJlc2V0IjpbIkN1cmlvc2l0w6kiLCJBZGFwdGFiaWxpdMOpIiwiVHJhdmFpbCBk4oCZw6lxdWlwZSIsIlLDqXNvbHV0aW9uIGRlIHByb2Jsw6htZXMiXSwic29mdFNraWxsc0N1c3RvbSI6IiIsImtleVNraWxscyI6W3sibmFtZSI6IiIsInJlcG8iOiIiLCJsaW5rIjoiIn0seyJuYW1lIjoiIiwicmVwbyI6IiIsImxpbmsiOiIifSx7Im5hbWUiOiIiLCJyZXBvIjoiIiwibGluayI6IiJ9XSwicGlubmVkUmVwb3MiOiJMdWNpbGxlLVIvYWRhcmVtaXNlLCBpZGVlcmFuZG8sIG1hY2hpbmUtYS1pbnZvY2F0aW9uLCBhZGF0YXZpeiIsImxpbmtzIjp7ImdpdGh1YiI6Imh0dHBzOi8vZ2l0aHViLmNvbS9NYWtpYmF5cHJvLyIsImxpbmtlZGluIjoid3d3LmxpbmtlZGluLmNvbS9pbi9tYXhlbmNlLWNob3RhcmQtOThhYWExMTA2Iiwid2Vic2l0ZSI6IiJ9LCJiYWRnZXNQcmVzZXQiOlsiSFRNTDUiLCJDU1MzIiwiSmF2YVNjcmlwdCIsIlJlYWN0IiwiVHlwZVNjcmlwdCIsIlRhaWx3aW5kIiwiTm9kZUpTIiwiRXhwcmVzcyIsIkphdmEiLCJQb3N0Z3JlU1FMIiwiRG9ja2VyIiwiR2l0IiwiR2l0SHViIiwiVml0ZXN0Il0sImJhZGdlc0N1c3RvbSI6IiIsInNraWxsc0Rpc3BsYXkiOiJiYWRnZXMiLCJ0eXBpbmdMaW5lcyI6IkJpZW52ZW51ZSBzdXIgbW9uIHByb2ZpbCDwn5GLXG5K4oCZYWltZSBhcHByZW5kcmUgZXQgcGFydGFnZXIiLCJzdW1tYXJ5Q2FyZHMiOlsicmVwb3MtcGVyLWxhbmd1YWdlIiwibW9zdC1jb21taXQtbGFuZ3VhZ2UiXSwidHJvcGh5QmFzZVVybCI6Imh0dHBzOi8vdHJvcGh5LnJ5Z2xjbG91ZC5uZXQiLCJzdHlsZSI6Im1pbmltYWwiLCJzdGF0c1RoZW1lIjoiZ2l0aHViX2RhcmsiLCJzdGF0c0Jhc2VVcmwiOiJodHRwczovL2dpdGh1Yi1yZWFkbWUtc3RhdHMudmVyY2VsLmFwcCIsInNlY3Rpb25zIjp7ImhlYWRlciI6ZmFsc2UsInR5cGluZyI6ZmFsc2UsImJpbyI6dHJ1ZSwiYmFkZ2VzIjp0cnVlLCJzb2Z0U2tpbGxzIjp0cnVlLCJrZXlTa2lsbHMiOmZhbHNlLCJwcm9qZWN0cyI6dHJ1ZSwic3RhdHMiOnRydWUsInN1bW1hcnlDYXJkcyI6ZmFsc2UsInRyb3BoaWVzIjpmYWxzZSwibGlua3MiOnRydWUsImZ1biI6ZmFsc2UsImNoYW5nZWxvZyI6ZmFsc2UsInZpc2l0b3JzIjp0cnVlfSwic2VjdGlvbk9yZGVyIjpbImhlYWRlciIsInR5cGluZyIsImJpbyIsImJhZGdlcyIsInNvZnRTa2lsbHMiLCJrZXlTa2lsbHMiLCJwcm9qZWN0cyIsInN0YXRzIiwic3VtbWFyeUNhcmRzIiwidHJvcGhpZXMiLCJsaW5rcyIsImZ1biIsImNoYW5nZWxvZyIsInZpc2l0b3JzIl0sImZ1bkZhY3QiOiIiLCJxdW90ZSI6IiIsImNoYW5nZWxvZ0ltYWdlVXJsIjoiIiwiZW1iZWRDb25maWciOnRydWV9 -->
