@@ -3,7 +3,7 @@
 <p align="center"><a href="#user-content-francais"><picture><source media="(prefers-color-scheme: dark)" srcset="titres/bouton-fr-sombre.svg"><img alt="Version française" src="titres/bouton-fr-clair.svg"></picture></a>&nbsp;&nbsp;&nbsp;<a href="#user-content-english"><picture><source media="(prefers-color-scheme: dark)" srcset="titres/bouton-en-sombre.svg"><img alt="English version" src="titres/bouton-en-clair.svg"></picture></a></p>
 
 <details name="langue" open>
-<summary><b>🇫🇷 Français</b></summary>
+<summary>🇫🇷</summary>
 
 <a id="francais"></a>
 
@@ -172,7 +172,7 @@ Places de stationnement à Paris via l'API Open Data de la Ville : recherche, fi
 </details>
 
 <details name="langue">
-<summary><b>🇬🇧 English</b></summary>
+<summary>🇬🇧</summary>
 
 <a id="english"></a>
 
