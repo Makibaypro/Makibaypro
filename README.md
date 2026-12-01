@@ -1,7 +1,11 @@
 <img src="banniere-animee.gif" alt="Maxence Chotard — Développeur fullstack · JS · Node · React · PostgreSQL — Alternance dès février 2027" width="100%" />
 
+<p align="center"><a href="#user-content-francais"><picture><source media="(prefers-color-scheme: dark)" srcset="titres/bouton-fr-sombre.svg"><img alt="Version française" src="titres/bouton-fr-clair.svg"></picture></a>&nbsp;&nbsp;&nbsp;<a href="#user-content-english"><picture><source media="(prefers-color-scheme: dark)" srcset="titres/bouton-en-sombre.svg"><img alt="English version" src="titres/bouton-en-clair.svg"></picture></a></p>
+
 <details name="langue" open>
 <summary><b>🇫🇷 Français</b></summary>
+
+<a id="francais"></a>
 
 ### Développeur web fullstack JavaScript · ex-3D/VFX ✨
 
@@ -170,6 +174,8 @@ Places de stationnement à Paris via l'API Open Data de la Ville : recherche, fi
 <details name="langue">
 <summary><b>🇬🇧 English</b></summary>
 
+<a id="english"></a>
+
 ### Fullstack JavaScript web developer · former 3D/VFX artist ✨
 
 <p align="center"><img alt="Welcome! I love learning and sharing. Looking forward to working together! ;)" src="https://readme-typing-svg.demolab.com?font=Fragment+Mono&weight=400&size=22&pause=1000&color=5EEAD4&center=true&vCenter=true&width=600&lines=Welcome!;I%20love%20learning%20and%20sharing;Looking%20forward%20to%20working%20together!%20%3B)" /></p>
@@ -241,12 +247,12 @@ After 5 years in 3D and visual effects, I switched careers to web development. I
 
 <sub>TEAM PROJECT · 4 PEOPLE · IN PROGRESS</sub>
 
-Web app for people caring for a relative who is losing autonomy: organizing daily life and sharing information with home-care workers.
+Web app for people caring for a relative who is losing their independence: organizing daily life and sharing information with home-care workers.
 
-**My part: the Calendar module, front to back**
+**My part: the Calendar module, end to end (front end and back end)**
 - Calendar page with day, week and month views
 - SQL queries and authentication-protected routes
-- HTTP tests, day-to-day navigation, loading state
+- HTTP tests, navigation between days, loading state
 - User stories and reference mockups
 
 `React` `Tailwind` `Express` `PostgreSQL`
@@ -260,7 +266,7 @@ Web app for people caring for a relative who is losing autonomy: organizing dail
 </picture>
 </a></h3>
 
-<sub>TEAM PROJECT · 3 PEOPLE · END OF BLOCK 1</sub>
+<sub>TEAM PROJECT · 3 PEOPLE · END OF TRAINING MODULE 1</sub>
 
 Inventory management for La Remise, a non-profit reuse and repair store: volunteers, filterable stock, donation drop-offs and a statistics dashboard.
 
@@ -288,7 +294,7 @@ Inventory management for La Remise, a non-profit reuse and repair store: volunte
 
 <sub>SOLO PROJECT</sub>
 
-Hiking catalogue: choose one of 12 hikes, detailed page (difficulty, duration, elevation gain) and visuals that adapt to the level.
+Hiking catalogue: choose one of 12 hikes, detailed page (difficulty, duration, elevation gain) and visuals that adapt to the difficulty level.
 
 `React` `Vite`
 
