@@ -1,4 +1,4 @@
-<img src="banniere.png" alt="Maxence Chotard — Développeur fullstack · JS · Node · React · PostgreSQL — Alternance dès février 2027" width="100%" />
+<img src="banniere-animee.gif" alt="Maxence Chotard — Développeur fullstack · JS · Node · React · PostgreSQL — Alternance dès février 2027" width="100%" />
 
 ### Développeur web fullstack JavaScript · ex-3D/VFX ✨
 
